@@ -1,0 +1,26 @@
+class ArmstrongeNumber
+{
+    public static void main(String[] args)
+    {
+        int nums=153;
+        int original=nums;
+        int r,result=0,temp=0;
+        while(nums!=0)
+        {
+            temp=nums%10;
+            temp++;
+        }
+        while(temp!=0)
+        {
+            r=nums%10;
+            result=result+r*r*r;
+            nums/=10;
+        }
+        if(original==result)
+        {
+            System.out.println("Armstrong Number:");
+        }else{
+            System.out.println("Not a Armstrong Number:");
+        }
+    }
+}
